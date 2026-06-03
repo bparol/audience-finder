@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Mirrors AudienceFinder.entitlements for the test host.
+         Add keychain-access-groups here when enabling development signing so tests
+         can exercise the Data Protection Keychain path directly.
+
+    <key>keychain-access-groups</key>
+    <array>
+        <string>$(AppIdentifierPrefix)com.boguslawparol.audiencefinder</string>
+        <string>$(AppIdentifierPrefix)com.boguslawparol.audiencefinder.tests</string>
+    </array>
+    -->
+</dict>
+</plist>

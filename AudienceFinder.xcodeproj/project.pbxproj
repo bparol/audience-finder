@@ -1,0 +1,1445 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0347CA143A0C4ECB5E014D69 /* WireRecorderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF7A9802FF2751837E226D6D /* WireRecorderTests.swift */; };
+		048AA33CAEFD991267D0924D /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BE9AE31FCDD7E781A6C879E /* Project.swift */; };
+		06E10C6B6551A2428837AFCA /* RedditAPIClientCaptureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3905AB76B29A5CE8DB53F943 /* RedditAPIClientCaptureTests.swift */; };
+		0763C9C9B9F9D0DE54CB8671 /* HNAlgoliaClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB75E272CD22E97107F5CBA /* HNAlgoliaClient.swift */; };
+		08156C9E2DC3D3BDAAF30ACC /* MarkdownIngestor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49454EB8A2444F0ACF29552 /* MarkdownIngestor.swift */; };
+		0A42F75FC171D1F3B6567082 /* SearchStageViewModelHNReplyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEAA08B47D655C9B495485BD /* SearchStageViewModelHNReplyTests.swift */; };
+		0AA81B57FECA41E9F475115B /* SearchStageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D37A7A043C775249EC0262A /* SearchStageViewModel.swift */; };
+		0ACCDFAD62FE140ABAB349EE /* MaterialsPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0976919BEB581D920C07B112 /* MaterialsPanel.swift */; };
+		0C6B8CF6FE84D8DADDB249E9 /* SearchDetailsTree.swift in Sources */ = {isa = PBXBuildFile; fileRef = B39C889E758F3AD75A808406 /* SearchDetailsTree.swift */; };
+		0C87841973CDE66300AE173C /* ExtractionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E89E9F9FB39E196BF8DB32D /* ExtractionService.swift */; };
+		0DF410753064FCAB18B8F924 /* ProjectInfoHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B45A18B0BD5FD0BC2C4797C /* ProjectInfoHeader.swift */; };
+		0EC6955CBA5D05FAEF21E0E6 /* quote-selection-loose.md in Resources */ = {isa = PBXBuildFile; fileRef = 25CAC63F43A98F6CBC6DDAE2 /* quote-selection-loose.md */; };
+		0F1D88C796470FCE7FE37683 /* ProviderConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADD0423941264EB1924F4832 /* ProviderConfig.swift */; };
+		1181A9254562F8E654708719 /* Comment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E6F22072E17AFEA5DB093C1 /* Comment.swift */; };
+		126DE39B2AED326B7EC4C569 /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831410901FE172B2B87F4A51 /* MainWindowView.swift */; };
+		1342DADFE2A05378F1CF489A /* SearchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC60D54FE19B80B912BFA07 /* SearchEngine.swift */; };
+		14DD24F6392077711CDF0807 /* QuoteSelectionStrictnessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21918C29FA6BE8FBD3F245D0 /* QuoteSelectionStrictnessTests.swift */; };
+		156A3E79C37D785D85373C01 /* ProblemStageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9E6E34F8C50DEE47B423014 /* ProblemStageViewModel.swift */; };
+		183B242708B86F2BD985A58D /* HNActivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17A60D1C72E6EBD08B61568F /* HNActivityService.swift */; };
+		1913DD1932D57784D8849E01 /* Stage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 543263144A75629590E476A7 /* Stage.swift */; };
+		19B768304F58EBFFCCEA789C /* UUID+Stable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26C186091B788EBCA08FB807 /* UUID+Stable.swift */; };
+		1A41A0AE780D133AF19C4EE9 /* SecretsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 878A5A0693CDA1ED1AED4634 /* SecretsStoreTests.swift */; };
+		1C939145629C0CA2966E614C /* SearchTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C901A038C7A17056BDB3D549 /* SearchTabView.swift */; };
+		1F8454BBA881A2D364A952E9 /* HNTestURLProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 770BE5B845C75829B28C29B2 /* HNTestURLProtocol.swift */; };
+		1F98EE9A24729925A292D5E1 /* DiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C648ACB60FE4D305758FB13 /* DiscoveryService.swift */; };
+		207C9864DD5DDEA36AE9D618 /* SolutionDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5454EC23B639A03EBA4FDF94 /* SolutionDraft.swift */; };
+		2228FC1A2AC4AAC2A3C7706A /* LLMMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17448461A1439128157D6C6A /* LLMMessage.swift */; };
+		230415FF2F9407B7CD465464 /* QuoteSelectionStrictness.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28F02B46515BC0A65BDC8D1 /* QuoteSelectionStrictness.swift */; };
+		2332C1448008741AB8A9C3F6 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 619F77BB285BA433AEF408C4 /* Logger.swift */; };
+		248E4CF241A8DCDBEC9A7FEE /* RedditPermalinkParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BA37785784368BC13A9EBDE /* RedditPermalinkParserTests.swift */; };
+		25F06E68F2DE2F920EA738AB /* ProjectContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A2EE4AF135498D317BE4FA9 /* ProjectContentView.swift */; };
+		26C1F587A9359D21305790FF /* TopicList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43DB041B8030E0A9D628DFBF /* TopicList.swift */; };
+		2711A7401820C8AD28A032DA /* ClaudeLLMProviderCaptureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1A712C6436A0A391CDF024 /* ClaudeLLMProviderCaptureTests.swift */; };
+		29D5A2739D0884B8302B3FD0 /* SelectedQuote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 491679686F262B03E5CDD3A7 /* SelectedQuote.swift */; };
+		2E210B8F8B55E5F24E2233B9 /* RedditQuerySanitizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EEED2AB9DAE73FA3C483443 /* RedditQuerySanitizer.swift */; };
+		2E411AFD1B25D0744512F14D /* ProxyConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 201A172F82E85A89F72910F0 /* ProxyConfig.swift */; };
+		2EF5B4EED5E217F57170BFDF /* PrettyJSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = E21102EAFEC41DB8700800F9 /* PrettyJSON.swift */; };
+		2FE3CB42021E8FB7BAB0195C /* SolutionTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5877D040B113BE621FF40901 /* SolutionTabView.swift */; };
+		3081033485B3C550EED1F1D5 /* TuistBundle+AudienceFinderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00648501B3E6D33ECB205CB /* TuistBundle+AudienceFinderTests.swift */; };
+		311A9325B842097A0C7A8F10 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFEEA02A55FA9ED4F92A17B7 /* KeychainStore.swift */; };
+		33990248745D9B0EC94C98E4 /* HNAccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60BE5F8027EB0FFD2DD1DA18 /* HNAccountStore.swift */; };
+		35CAD7081173E5AC4A24BA1B /* MaterialIngestService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E56D78862ADA7E5EEE43B9C5 /* MaterialIngestService.swift */; };
+		36609EECF98749C26BABB797 /* problem.md in Resources */ = {isa = PBXBuildFile; fileRef = 892FEB6CD7F993EBD4625A65 /* problem.md */; };
+		38BB8751FE1961F100B08115 /* ClaudeLLMProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D821F09EBBDB99E792300F5 /* ClaudeLLMProvider.swift */; };
+		3A9BD82C31E055EC5C2DAEAF /* LocalRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F3EFE158F1A1EC146756AAD /* LocalRepository.swift */; };
+		3B12AD51400672AB10975C70 /* HNItemPermalinkParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0450E7CA8F30CAA3343CB50 /* HNItemPermalinkParser.swift */; };
+		3BEE9260FC46C572D01C6DE2 /* TuistBundle+AudienceFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B8DA3A5A0EFB0C741CD6068 /* TuistBundle+AudienceFinder.swift */; };
+		3E8007FC38E4FE77036C94EF /* ChatRole.swift in Sources */ = {isa = PBXBuildFile; fileRef = 611955C4FB552400383C5716 /* ChatRole.swift */; };
+		3F9B254F9ECE86F9ADA81ED4 /* ProjectLLMSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0718C94595C8C15852F5BB5B /* ProjectLLMSettingsView.swift */; };
+		47398431DA165751B2169DD0 /* SelectedQuoteEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9ED8149A74C8A69038F24F6 /* SelectedQuoteEntity.swift */; };
+		49220B0B6A19B8CB0670D4F3 /* MaterialIngestServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11DD97BCE83C5FA66DD6493 /* MaterialIngestServiceTests.swift */; };
+		4A6CA51D5C05E0E06547DD95 /* SmokeTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6498069A18559ED0E09C0DFE /* SmokeTest.swift */; };
+		4C0F0BF6144D70F6E54F6B0E /* StageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9623A60D31EFDCB7EBA7D21 /* StageTests.swift */; };
+		4E08E7A2D6D77A8DFC195D3C /* RedditQuerySanitizerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF508A3F4E0E54DD022599C3 /* RedditQuerySanitizerTests.swift */; };
+		4E0EB4BDBEB1189612E7968D /* AudienceFinderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6489C32866435D136954BCC2 /* AudienceFinderApp.swift */; };
+		50C9DBC3C31941F623359395 /* QuoteSelectionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFC4A2C031F6460936392335 /* QuoteSelectionServiceTests.swift */; };
+		51154C9CB460D5F63D2359EC /* SecretsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C701101F92CFF0A0FE565A6 /* SecretsStore.swift */; };
+		588DEC9E48D54ACE903D9FE2 /* PromptLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2C6A337F4A9D85619CDE81D /* PromptLibrary.swift */; };
+		59D38369D2BBEDCCD514117A /* ProjectPhrase.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECC33FBC84B752231C66203A /* ProjectPhrase.swift */; };
+		5B683597E82E13D88C8DC57A /* solution.md in Resources */ = {isa = PBXBuildFile; fileRef = BB6515F14A27364877D524EB /* solution.md */; };
+		5BC230AECF62D2E3CA82EC7A /* HNActivityServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4FD94366FF5ED1864CA4C8A /* HNActivityServiceTests.swift */; };
+		5C3C290EF215096056B42817 /* LocalRepositorySolutionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D74CFB7CE774B8D52A13FC6 /* LocalRepositorySolutionTests.swift */; };
+		5E04ED96155A323604A5D2E2 /* RedditAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B8745F754C10ED5B70EA98B /* RedditAuthService.swift */; };
+		6349F23AF7609AC738B8F770 /* RedditAuthCredentials.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17C88101B467D060C3D901DC /* RedditAuthCredentials.swift */; };
+		6559FF88D7160C9F6486C321 /* KeychainStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 032A8F28544CB226C84E78A9 /* KeychainStoreTests.swift */; };
+		66F046BAC14E3240C515590A /* ModelSchemaV2.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7549715CB694917F3726E8E /* ModelSchemaV2.swift */; };
+		66F8C40254E43858984499FE /* ConversationServiceSolutionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E15A7C4B8CEC6584179A30B /* ConversationServiceSolutionTests.swift */; };
+		6945653997A5B1596485F435 /* TopicsDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CB6997310C3642406826F82 /* TopicsDraft.swift */; };
+		6C1531A4B98D73B266E07708 /* JSONExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A321D9F207EBF7F69F56FB3 /* JSONExtractor.swift */; };
+		6D4AC770A4C4306A28194416 /* LocalRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D70DE529F6DC24BB331703 /* LocalRepositoryTests.swift */; };
+		6DB3088F9C87A4A69198E029 /* SearchResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC68818DEEE837BA1AFEC66E /* SearchResult.swift */; };
+		6F7BE27CFE6574232580A6FC /* ProblemDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFDAEB7517A7FABAAD185A41 /* ProblemDraft.swift */; };
+		72DAE324065541C81360A670 /* SearchDetailsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF7E9564493B11198FA795F6 /* SearchDetailsSheet.swift */; };
+		738354754A24A2170BBDCD3A /* AddMaterialButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 455C696EFD1756D70686E7D9 /* AddMaterialButton.swift */; };
+		74438D99CA7FF7397A5B2902 /* ProjectPhrasesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38C591864B62967A07B95939 /* ProjectPhrasesStore.swift */; };
+		778977722E2E471D70E28A01 /* SolutionDraftView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10665963B59396F148F36DB5 /* SolutionDraftView.swift */; };
+		791D48BDB07E42C0113B7882 /* TopicPhrase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D0C4AB4A7063B9C2592A311 /* TopicPhrase.swift */; };
+		7995F4C27CC2E35D836FB59B /* HackerNewsSearchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A773BB17E8075D0AB1551D4 /* HackerNewsSearchEngine.swift */; };
+		7C9D3C07CA1B1B84CA69A0E2 /* ProjectFingerprint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4363BE80D6411CB10A006899 /* ProjectFingerprint.swift */; };
+		7ED530D55830137118865462 /* AnswerGenerationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70DCBE75D7BC96BE7CCE2946 /* AnswerGenerationService.swift */; };
+		8037CB0F6266F75DBCE8F45C /* WebAuthPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A4085933D69143A4EB7208 /* WebAuthPresenter.swift */; };
+		81552E0CE4DB4AF85F2B96D4 /* ProjectLLMSettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96B631E7589883F1BD89A4AA /* ProjectLLMSettingsStore.swift */; };
+		83B54D1FD3EDD1402F6F525C /* HNTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4979839DD219D86DD186282 /* HNTag.swift */; };
+		8681A954B32136D05EE8D1AE /* ApprovalBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAE4CC28560241DF890EC94 /* ApprovalBanner.swift */; };
+		86C20D606F9CF59A2E65124B /* PermalinkURL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FBCF8CCEC8D1403614BF8D2 /* PermalinkURL.swift */; };
+		8745ACCBA59EE16972CE07CF /* answer-generation.md in Resources */ = {isa = PBXBuildFile; fileRef = FFB109467427949B9F1AECE6 /* answer-generation.md */; };
+		87A980BFBA4067D35437B524 /* SolutionDefinition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E0452651948901709F720DA /* SolutionDefinition.swift */; };
+		886DD7EEFFBB8CDDCA0EE257 /* NewProjectSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE854B3880AE39C9662C3DC /* NewProjectSheet.swift */; };
+		89429935298F9E5893F1ABF2 /* Material.swift in Sources */ = {isa = PBXBuildFile; fileRef = B49E865413A1BAD42A732C84 /* Material.swift */; };
+		8AF2489B5B4E2411180792E7 /* HackerNewsSettingsPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DC3F43610A1B0DCF6A9D3E6 /* HackerNewsSettingsPane.swift */; };
+		8CBF03588344B283C253B5AD /* RedditAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 609A92C727DC4D88FD4368D5 /* RedditAPIClient.swift */; };
+		8CE435DD1A718BFF4436F57B /* RedditOAuthError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AF9EC68B7AA784F27831CFD /* RedditOAuthError.swift */; };
+		8DE69A0BD57E682247AB91B9 /* RedditUserActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40859A062B0ED3A68A0F0706 /* RedditUserActivity.swift */; };
+		8F2137A9C2422698E2F699CD /* HNAlgoliaError.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5DE48F02749E1A125C15B3C /* HNAlgoliaError.swift */; };
+		91E1C65864EF9F05B0A82E64 /* ProblemDraftView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AA9FE206CE3466589CBF628 /* ProblemDraftView.swift */; };
+		9498DF58808A29F338BCFED6 /* HNAccountStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ED0D301DC232B9C9DD371B8 /* HNAccountStoreTests.swift */; };
+		9585EDF387EADC94DD720E4B /* SearchRun.swift in Sources */ = {isa = PBXBuildFile; fileRef = F58F507A5CBB720F56ADBB6C /* SearchRun.swift */; };
+		95DE1FCE8518C18D8F786C36 /* Repository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E437E99748B52A8AD44A71A /* Repository.swift */; };
+		95F5435E51762F7C3F81E7A9 /* ProviderErrors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DFEEC7F5A69423329B307BB /* ProviderErrors.swift */; };
+		96920362821B377FE975CC78 /* quote-selection-balanced.md in Resources */ = {isa = PBXBuildFile; fileRef = 2C53507B5D8D7412B8D7CFE3 /* quote-selection-balanced.md */; };
+		97154C5F7B600D21EBD86335 /* ProjectFingerprintTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37379C67830E9AA20F7D042E /* ProjectFingerprintTests.swift */; };
+		974A91EA41D8826C574B2437 /* RedditAPIClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C49E0BC346055733EE0AE8AE /* RedditAPIClientTests.swift */; };
+		987B1BB4D02F404F36E80140 /* RedditCookieJar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F18A058DAF4BB1E3A71589C /* RedditCookieJar.swift */; };
+		9C968E879A0BAA2FDF730E48 /* AnswerStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF715CB1BBE35DCA409E540D /* AnswerStyle.swift */; };
+		9E234E72A9B23A9BC78161AC /* EngineFactoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93B1A2F7CE4E1DDD5DB87ECA /* EngineFactoryTests.swift */; };
+		9E555E20F8DFA2DB0DAE88C9 /* ProblemTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 974707CA79442DE47B8D5B4B /* ProblemTabView.swift */; };
+		A35CA37A7F5154DA4C199F37 /* HNAlgoliaClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC708FFE6A234AE4BC285E57 /* HNAlgoliaClientTests.swift */; };
+		A38FA7DA9E851C9A2A9DF05E /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27A9382D6DCC3519AB6CD486 /* AppContainer.swift */; };
+		A99B0F3B09B3FC2B537825B6 /* PrettyJSONTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D9C157F8A3C94A8860A8B20 /* PrettyJSONTests.swift */; };
+		AAF900622D24F33D0A9F9AAD /* quote-selection-strict.md in Resources */ = {isa = PBXBuildFile; fileRef = B3588FA386AFD37F589A452F /* quote-selection-strict.md */; };
+		AD7C373BE0E5F593C1227497 /* PendingBorderOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5E34917CFE11EDEB428DA9 /* PendingBorderOverlay.swift */; };
+		ADA519D9BFB0FA229BAA5014 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DEEA2034E44584A61F5D2CE /* ChatView.swift */; };
+		AE88AC4F834EE22716EC4B77 /* ProblemDefinition.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA248158B33E0AD2AF970D63 /* ProblemDefinition.swift */; };
+		AED868A5D4D5779A3FF15768 /* HNItemPermalinkParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39B8523731EBDFE059618CF /* HNItemPermalinkParserTests.swift */; };
+		B02FC8FF7C37A7928EBBCBFE /* SearchTopic.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11485F3147FC9B09D95C71A /* SearchTopic.swift */; };
+		B07088E161404AB034B250A9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A03332CA06A3E69CAD4D85B0 /* SettingsView.swift */; };
+		B0B8F777B83BD2DC287AA205 /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = 984CF5EA742269B220B10FC1 /* Post.swift */; };
+		B2A3B95478D566908CE46501 /* ModelSchemaV1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31DD21F659ECAD1EE1CDD736 /* ModelSchemaV1.swift */; };
+		B6D9BBC6197FE1347204A602 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB8F84BEC3D5A8E93A5149A1 /* AppEnvironment.swift */; };
+		B7F366A3E47EC0DB347D1CAA /* TopicsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB400E06B3BD8460EA670915 /* TopicsTabView.swift */; };
+		B96A541447CA38163F80800A /* ConversationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6594B55E2645E08134A919E8 /* ConversationService.swift */; };
+		BD764492B1E34F04887D3162 /* SearchStageDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBFAEAFE8017CAFA38E08DBF /* SearchStageDependencies.swift */; };
+		BEF47E7B68DD69BBB5A07F62 /* QuoteSelectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE7C9D107480EDABA038DE07 /* QuoteSelectionService.swift */; };
+		BFA38874C9ED385CD2BFBFA1 /* ProjectService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DEE7D979164B56CFB3A6A5B /* ProjectService.swift */; };
+		C39860DB7EA0268FA43B5B28 /* UserCommentsCacheMigrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A554533C4C079DCFC3433643 /* UserCommentsCacheMigrationTests.swift */; };
+		C552EC97AB7693836AC63B57 /* ConversationTurn.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB546F0A42503C37440EAAAB /* ConversationTurn.swift */; };
+		C6E04614A5338B203075E277 /* SolutionStageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF79EFC800B8698A91C7D828 /* SolutionStageViewModel.swift */; };
+		C78A472AD34F418796B85562 /* PendingRedditFetch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EAC64D640E2FB45452BF33B /* PendingRedditFetch.swift */; };
+		C891A783C629BA71B0C1F205 /* PlatformPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 574D43E0817903A159D5707A /* PlatformPicker.swift */; };
+		C9408044CC8481AC05638E31 /* SearchStageViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23ECCA3E6F41DFF52E79B9B6 /* SearchStageViewModelTests.swift */; };
+		C9BDE217FCF5B1266EC53EE1 /* DiscoverySummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAFA1815C8060CF5E1012F5F /* DiscoverySummary.swift */; };
+		CC6179565F96D594D84459C8 /* SearchPlatform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43369F50E5CF57F4791171B4 /* SearchPlatform.swift */; };
+		CCE678368008F04BBECE2390 /* MyCommentsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD99638669990654EFD3DC15 /* MyCommentsSheet.swift */; };
+		CD6CC2BEF11D4FA11B719077 /* RedditSignInSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 338B0F62D564D5B2D98B89E5 /* RedditSignInSheet.swift */; };
+		CE2DBFC29B208E3C3B26874A /* HNAlgoliaHit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38F8F710521AE532AC5CEB05 /* HNAlgoliaHit.swift */; };
+		D274B6FE528C15828EAC1662 /* ChatBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF192C7FC1CECEBF982EAE18 /* ChatBubble.swift */; };
+		D4DDB2AAE0E305F90D41F880 /* LLMProviderRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38C5F77575870D9E733B6B22 /* LLMProviderRegistry.swift */; };
+		D4F87360535CDD982DCC7043 /* HNAlgoliaHitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C95C24D5D5A968DE1E2FA3A9 /* HNAlgoliaHitTests.swift */; };
+		D7954295B7F0535B705282FA /* Conversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3E57EF5A17ED1E275D7C97B /* Conversation.swift */; };
+		D7C8FFD186670D27B19E2FC1 /* RedditPermalinkParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E207D7B497ED86CE35DFE24 /* RedditPermalinkParser.swift */; };
+		D7ECE3239A2D0B378B9FBE93 /* LocalRepositoryTopicsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E68F6BE8A7C0119579CBCDC /* LocalRepositoryTopicsTests.swift */; };
+		DA345079FA1EAAE63FA92FD8 /* ConversationServiceTopicsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDDB115DF747B98651F584AC /* ConversationServiceTopicsTests.swift */; };
+		DC45A1542FE14D93FBCFAAEE /* ConversationServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11C3D2332FDA6AC1352F9595 /* ConversationServiceTests.swift */; };
+		E1FD76F8F2F59F855FE1F66A /* topics.md in Resources */ = {isa = PBXBuildFile; fileRef = 489C3C74159692A7695D2C40 /* topics.md */; };
+		E381BD05481633B7146C857A /* LLMProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 321EF53B62D4777338EF4BD6 /* LLMProvider.swift */; };
+		E4E85D0E14C12771352DD7E0 /* FavoritesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4A155BF016F832E64F18511 /* FavoritesSheet.swift */; };
+		E802A990F01F35193F4E867C /* RedditSearchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3873D27464581BBEF7F26B45 /* RedditSearchEngine.swift */; };
+		E848B886AEC108D3E69E4FE4 /* ContentType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26DC895FB0E51DBBF16DA21E /* ContentType.swift */; };
+		E8789159289F8F67567B0DB0 /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 533D04C5FD375215EC3B8ED1 /* ChatMessage.swift */; };
+		E9DD61A62527EE1C8F3274B3 /* LocalRepositorySearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0CD60FC3585C3EE8EF390DE /* LocalRepositorySearchTests.swift */; };
+		E9DD7F3C414B69518202CEC5 /* HackerNewsSearchEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C21AFC762AE318C321FE7F6E /* HackerNewsSearchEngineTests.swift */; };
+		ED1D463C76147E21C7A95829 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEFAA3316BC87AD568F38584 /* Theme.swift */; };
+		EDED36E55A59B146D8E7D424 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2FDDF17D2F3F9ADDAD4755B /* SidebarView.swift */; };
+		F77F056C4666FEFF1DA3257D /* LocalRepositoryStrictnessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7DF39CD70CA650C1FDA803E /* LocalRepositoryStrictnessTests.swift */; };
+		F9E769F3F6095AF38251C86F /* TopicsStageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7989563EFA5D44D1C4C634E6 /* TopicsStageViewModel.swift */; };
+		FA31FD0302C19270D672E094 /* RedditAPIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1DB726EC1E1FF0A6DC7218 /* RedditAPIError.swift */; };
+		FB6976398A887E8DDF74F07F /* ProjectSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9287FEA4B9225252E9079428 /* ProjectSettingsSheet.swift */; };
+		FBA52B629B3D9D5ACAD74B6D /* PersistenceContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF83F6FF8B755F2197D16B6B /* PersistenceContainer.swift */; };
+		FC07705DDD87CAEF59AE24AD /* ClaudeLLMProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3864ECFB0B2F029A24F1CF2 /* ClaudeLLMProviderTests.swift */; };
+		FC8A7F8F709386650D96FBEE /* WireRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0514853E5E28B3EC1E1F5994 /* WireRecorder.swift */; };
+		FDBC575EAEA6302F9DFE6648 /* claude_refinement_response.json in Resources */ = {isa = PBXBuildFile; fileRef = 8D03C97E3768007197D0A2D4 /* claude_refinement_response.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8EDA82676133D74D10D7C340 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 372A4745D2C531641918207A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6FEF3DB3F83B2B4621BE2994;
+			remoteInfo = AudienceFinder;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		562972FDE26143E8C6435B37 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		64AAF7C4639805699FAAE6D9 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		032A8F28544CB226C84E78A9 /* KeychainStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStoreTests.swift; sourceTree = "<group>"; };
+		0514853E5E28B3EC1E1F5994 /* WireRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WireRecorder.swift; sourceTree = "<group>"; };
+		0718C94595C8C15852F5BB5B /* ProjectLLMSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectLLMSettingsView.swift; sourceTree = "<group>"; };
+		0976919BEB581D920C07B112 /* MaterialsPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialsPanel.swift; sourceTree = "<group>"; };
+		0C701101F92CFF0A0FE565A6 /* SecretsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecretsStore.swift; sourceTree = "<group>"; };
+		0EB75E272CD22E97107F5CBA /* HNAlgoliaClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNAlgoliaClient.swift; sourceTree = "<group>"; };
+		10665963B59396F148F36DB5 /* SolutionDraftView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolutionDraftView.swift; sourceTree = "<group>"; };
+		11C3D2332FDA6AC1352F9595 /* ConversationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationServiceTests.swift; sourceTree = "<group>"; };
+		17448461A1439128157D6C6A /* LLMMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMMessage.swift; sourceTree = "<group>"; };
+		17A60D1C72E6EBD08B61568F /* HNActivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNActivityService.swift; sourceTree = "<group>"; };
+		17C88101B467D060C3D901DC /* RedditAuthCredentials.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditAuthCredentials.swift; sourceTree = "<group>"; };
+		18C3BC3A0013F913A6414D0D /* AudienceFinder.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AudienceFinder.entitlements; sourceTree = "<group>"; };
+		1AA9FE206CE3466589CBF628 /* ProblemDraftView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProblemDraftView.swift; sourceTree = "<group>"; };
+		1D821F09EBBDB99E792300F5 /* ClaudeLLMProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeLLMProvider.swift; sourceTree = "<group>"; };
+		1D9C157F8A3C94A8860A8B20 /* PrettyJSONTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrettyJSONTests.swift; sourceTree = "<group>"; };
+		201A172F82E85A89F72910F0 /* ProxyConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxyConfig.swift; sourceTree = "<group>"; };
+		21918C29FA6BE8FBD3F245D0 /* QuoteSelectionStrictnessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteSelectionStrictnessTests.swift; sourceTree = "<group>"; };
+		23ECCA3E6F41DFF52E79B9B6 /* SearchStageViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchStageViewModelTests.swift; sourceTree = "<group>"; };
+		25CAC63F43A98F6CBC6DDAE2 /* quote-selection-loose.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "quote-selection-loose.md"; sourceTree = "<group>"; };
+		26C186091B788EBCA08FB807 /* UUID+Stable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UUID+Stable.swift"; sourceTree = "<group>"; };
+		26DC895FB0E51DBBF16DA21E /* ContentType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentType.swift; sourceTree = "<group>"; };
+		27A9382D6DCC3519AB6CD486 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		2AF9EC68B7AA784F27831CFD /* RedditOAuthError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditOAuthError.swift; sourceTree = "<group>"; };
+		2BA37785784368BC13A9EBDE /* RedditPermalinkParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditPermalinkParserTests.swift; sourceTree = "<group>"; };
+		2BE9AE31FCDD7E781A6C879E /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		2C53507B5D8D7412B8D7CFE3 /* quote-selection-balanced.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "quote-selection-balanced.md"; sourceTree = "<group>"; };
+		2DC3F43610A1B0DCF6A9D3E6 /* HackerNewsSettingsPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HackerNewsSettingsPane.swift; sourceTree = "<group>"; };
+		2E15A7C4B8CEC6584179A30B /* ConversationServiceSolutionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationServiceSolutionTests.swift; sourceTree = "<group>"; };
+		2E6F22072E17AFEA5DB093C1 /* Comment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Comment.swift; sourceTree = "<group>"; };
+		2E89E9F9FB39E196BF8DB32D /* ExtractionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtractionService.swift; sourceTree = "<group>"; };
+		31DD21F659ECAD1EE1CDD736 /* ModelSchemaV1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelSchemaV1.swift; sourceTree = "<group>"; };
+		321EF53B62D4777338EF4BD6 /* LLMProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMProvider.swift; sourceTree = "<group>"; };
+		338B0F62D564D5B2D98B89E5 /* RedditSignInSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditSignInSheet.swift; sourceTree = "<group>"; };
+		37379C67830E9AA20F7D042E /* ProjectFingerprintTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectFingerprintTests.swift; sourceTree = "<group>"; };
+		3873D27464581BBEF7F26B45 /* RedditSearchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditSearchEngine.swift; sourceTree = "<group>"; };
+		38C591864B62967A07B95939 /* ProjectPhrasesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectPhrasesStore.swift; sourceTree = "<group>"; };
+		38C5F77575870D9E733B6B22 /* LLMProviderRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMProviderRegistry.swift; sourceTree = "<group>"; };
+		38F8F710521AE532AC5CEB05 /* HNAlgoliaHit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNAlgoliaHit.swift; sourceTree = "<group>"; };
+		3905AB76B29A5CE8DB53F943 /* RedditAPIClientCaptureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditAPIClientCaptureTests.swift; sourceTree = "<group>"; };
+		3B8DA3A5A0EFB0C741CD6068 /* TuistBundle+AudienceFinder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistBundle+AudienceFinder.swift"; sourceTree = "<group>"; };
+		3DEE7D979164B56CFB3A6A5B /* ProjectService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectService.swift; sourceTree = "<group>"; };
+		3F1A712C6436A0A391CDF024 /* ClaudeLLMProviderCaptureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeLLMProviderCaptureTests.swift; sourceTree = "<group>"; };
+		3F3EFE158F1A1EC146756AAD /* LocalRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalRepository.swift; sourceTree = "<group>"; };
+		40859A062B0ED3A68A0F0706 /* RedditUserActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditUserActivity.swift; sourceTree = "<group>"; };
+		43369F50E5CF57F4791171B4 /* SearchPlatform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchPlatform.swift; sourceTree = "<group>"; };
+		4363BE80D6411CB10A006899 /* ProjectFingerprint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectFingerprint.swift; sourceTree = "<group>"; };
+		43DB041B8030E0A9D628DFBF /* TopicList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopicList.swift; sourceTree = "<group>"; };
+		455C696EFD1756D70686E7D9 /* AddMaterialButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMaterialButton.swift; sourceTree = "<group>"; };
+		47D70DE529F6DC24BB331703 /* LocalRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalRepositoryTests.swift; sourceTree = "<group>"; };
+		489C3C74159692A7695D2C40 /* topics.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = topics.md; sourceTree = "<group>"; };
+		491679686F262B03E5CDD3A7 /* SelectedQuote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectedQuote.swift; sourceTree = "<group>"; };
+		4BC60D54FE19B80B912BFA07 /* SearchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchEngine.swift; sourceTree = "<group>"; };
+		4C648ACB60FE4D305758FB13 /* DiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryService.swift; sourceTree = "<group>"; };
+		4CAE4CC28560241DF890EC94 /* ApprovalBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApprovalBanner.swift; sourceTree = "<group>"; };
+		4CB6997310C3642406826F82 /* TopicsDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopicsDraft.swift; sourceTree = "<group>"; };
+		4D37A7A043C775249EC0262A /* SearchStageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchStageViewModel.swift; sourceTree = "<group>"; };
+		533D04C5FD375215EC3B8ED1 /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		543263144A75629590E476A7 /* Stage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stage.swift; sourceTree = "<group>"; };
+		5454EC23B639A03EBA4FDF94 /* SolutionDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolutionDraft.swift; sourceTree = "<group>"; };
+		574D43E0817903A159D5707A /* PlatformPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlatformPicker.swift; sourceTree = "<group>"; };
+		5877D040B113BE621FF40901 /* SolutionTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolutionTabView.swift; sourceTree = "<group>"; };
+		58AEFFE194049B0446ECA331 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5A773BB17E8075D0AB1551D4 /* HackerNewsSearchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HackerNewsSearchEngine.swift; sourceTree = "<group>"; };
+		5B45A18B0BD5FD0BC2C4797C /* ProjectInfoHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectInfoHeader.swift; sourceTree = "<group>"; };
+		5E437E99748B52A8AD44A71A /* Repository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Repository.swift; sourceTree = "<group>"; };
+		5E68F6BE8A7C0119579CBCDC /* LocalRepositoryTopicsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalRepositoryTopicsTests.swift; sourceTree = "<group>"; };
+		5EAC64D640E2FB45452BF33B /* PendingRedditFetch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PendingRedditFetch.swift; sourceTree = "<group>"; };
+		5F5E34917CFE11EDEB428DA9 /* PendingBorderOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PendingBorderOverlay.swift; sourceTree = "<group>"; };
+		609A92C727DC4D88FD4368D5 /* RedditAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditAPIClient.swift; sourceTree = "<group>"; };
+		60BE5F8027EB0FFD2DD1DA18 /* HNAccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNAccountStore.swift; sourceTree = "<group>"; };
+		611955C4FB552400383C5716 /* ChatRole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatRole.swift; sourceTree = "<group>"; };
+		619F77BB285BA433AEF408C4 /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
+		637351BC591125691DBDCF3F /* AudienceFinder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AudienceFinder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6489C32866435D136954BCC2 /* AudienceFinderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceFinderApp.swift; sourceTree = "<group>"; };
+		6498069A18559ED0E09C0DFE /* SmokeTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokeTest.swift; sourceTree = "<group>"; };
+		6594B55E2645E08134A919E8 /* ConversationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationService.swift; sourceTree = "<group>"; };
+		6A2EE4AF135498D317BE4FA9 /* ProjectContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectContentView.swift; sourceTree = "<group>"; };
+		6F18A058DAF4BB1E3A71589C /* RedditCookieJar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditCookieJar.swift; sourceTree = "<group>"; };
+		6FBCF8CCEC8D1403614BF8D2 /* PermalinkURL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermalinkURL.swift; sourceTree = "<group>"; };
+		70DCBE75D7BC96BE7CCE2946 /* AnswerGenerationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerGenerationService.swift; sourceTree = "<group>"; };
+		770BE5B845C75829B28C29B2 /* HNTestURLProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNTestURLProtocol.swift; sourceTree = "<group>"; };
+		7989563EFA5D44D1C4C634E6 /* TopicsStageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopicsStageViewModel.swift; sourceTree = "<group>"; };
+		7B8745F754C10ED5B70EA98B /* RedditAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditAuthService.swift; sourceTree = "<group>"; };
+		7D0C4AB4A7063B9C2592A311 /* TopicPhrase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopicPhrase.swift; sourceTree = "<group>"; };
+		7DE854B3880AE39C9662C3DC /* NewProjectSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewProjectSheet.swift; sourceTree = "<group>"; };
+		7E0452651948901709F720DA /* SolutionDefinition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolutionDefinition.swift; sourceTree = "<group>"; };
+		7ED0D301DC232B9C9DD371B8 /* HNAccountStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNAccountStoreTests.swift; sourceTree = "<group>"; };
+		80077E5B68AE8968E6529A89 /* AudienceFinderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AudienceFinderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		831410901FE172B2B87F4A51 /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowView.swift; sourceTree = "<group>"; };
+		878A5A0693CDA1ED1AED4634 /* SecretsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecretsStoreTests.swift; sourceTree = "<group>"; };
+		892FEB6CD7F993EBD4625A65 /* problem.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = problem.md; sourceTree = "<group>"; };
+		8934499D8229DC2651A5070B /* AudienceFinderTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "AudienceFinderTests-Info.plist"; sourceTree = "<group>"; };
+		8A321D9F207EBF7F69F56FB3 /* JSONExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONExtractor.swift; sourceTree = "<group>"; };
+		8D03C97E3768007197D0A2D4 /* claude_refinement_response.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = claude_refinement_response.json; sourceTree = "<group>"; };
+		8D74CFB7CE774B8D52A13FC6 /* LocalRepositorySolutionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalRepositorySolutionTests.swift; sourceTree = "<group>"; };
+		8DEEA2034E44584A61F5D2CE /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		8DFEEC7F5A69423329B307BB /* ProviderErrors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderErrors.swift; sourceTree = "<group>"; };
+		8E207D7B497ED86CE35DFE24 /* RedditPermalinkParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditPermalinkParser.swift; sourceTree = "<group>"; };
+		9287FEA4B9225252E9079428 /* ProjectSettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectSettingsSheet.swift; sourceTree = "<group>"; };
+		93B1A2F7CE4E1DDD5DB87ECA /* EngineFactoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineFactoryTests.swift; sourceTree = "<group>"; };
+		96B631E7589883F1BD89A4AA /* ProjectLLMSettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectLLMSettingsStore.swift; sourceTree = "<group>"; };
+		974707CA79442DE47B8D5B4B /* ProblemTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProblemTabView.swift; sourceTree = "<group>"; };
+		984CF5EA742269B220B10FC1 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		9EEED2AB9DAE73FA3C483443 /* RedditQuerySanitizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditQuerySanitizer.swift; sourceTree = "<group>"; };
+		A03332CA06A3E69CAD4D85B0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A0CD60FC3585C3EE8EF390DE /* LocalRepositorySearchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalRepositorySearchTests.swift; sourceTree = "<group>"; };
+		A2C6A337F4A9D85619CDE81D /* PromptLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptLibrary.swift; sourceTree = "<group>"; };
+		A2FDDF17D2F3F9ADDAD4755B /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		A554533C4C079DCFC3433643 /* UserCommentsCacheMigrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserCommentsCacheMigrationTests.swift; sourceTree = "<group>"; };
+		A7549715CB694917F3726E8E /* ModelSchemaV2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelSchemaV2.swift; sourceTree = "<group>"; };
+		AB546F0A42503C37440EAAAB /* ConversationTurn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationTurn.swift; sourceTree = "<group>"; };
+		ADD0423941264EB1924F4832 /* ProviderConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderConfig.swift; sourceTree = "<group>"; };
+		B0450E7CA8F30CAA3343CB50 /* HNItemPermalinkParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNItemPermalinkParser.swift; sourceTree = "<group>"; };
+		B0A4085933D69143A4EB7208 /* WebAuthPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebAuthPresenter.swift; sourceTree = "<group>"; };
+		B3588FA386AFD37F589A452F /* quote-selection-strict.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "quote-selection-strict.md"; sourceTree = "<group>"; };
+		B39C889E758F3AD75A808406 /* SearchDetailsTree.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchDetailsTree.swift; sourceTree = "<group>"; };
+		B49E865413A1BAD42A732C84 /* Material.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Material.swift; sourceTree = "<group>"; };
+		B7A6E3642EDE4FC4870A933C /* AudienceFinderTests.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AudienceFinderTests.entitlements; sourceTree = "<group>"; };
+		BB6515F14A27364877D524EB /* solution.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = solution.md; sourceTree = "<group>"; };
+		BFEEA02A55FA9ED4F92A17B7 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		C21AFC762AE318C321FE7F6E /* HackerNewsSearchEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HackerNewsSearchEngineTests.swift; sourceTree = "<group>"; };
+		C49E0BC346055733EE0AE8AE /* RedditAPIClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditAPIClientTests.swift; sourceTree = "<group>"; };
+		C4FD94366FF5ED1864CA4C8A /* HNActivityServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNActivityServiceTests.swift; sourceTree = "<group>"; };
+		C901A038C7A17056BDB3D549 /* SearchTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchTabView.swift; sourceTree = "<group>"; };
+		C95C24D5D5A968DE1E2FA3A9 /* HNAlgoliaHitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNAlgoliaHitTests.swift; sourceTree = "<group>"; };
+		C9623A60D31EFDCB7EBA7D21 /* StageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageTests.swift; sourceTree = "<group>"; };
+		CB400E06B3BD8460EA670915 /* TopicsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopicsTabView.swift; sourceTree = "<group>"; };
+		CE7C9D107480EDABA038DE07 /* QuoteSelectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteSelectionService.swift; sourceTree = "<group>"; };
+		CEAA08B47D655C9B495485BD /* SearchStageViewModelHNReplyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchStageViewModelHNReplyTests.swift; sourceTree = "<group>"; };
+		CEFAA3316BC87AD568F38584 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		CF508A3F4E0E54DD022599C3 /* RedditQuerySanitizerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditQuerySanitizerTests.swift; sourceTree = "<group>"; };
+		CF715CB1BBE35DCA409E540D /* AnswerStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerStyle.swift; sourceTree = "<group>"; };
+		CFC4A2C031F6460936392335 /* QuoteSelectionServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteSelectionServiceTests.swift; sourceTree = "<group>"; };
+		CFDAEB7517A7FABAAD185A41 /* ProblemDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProblemDraft.swift; sourceTree = "<group>"; };
+		D39B8523731EBDFE059618CF /* HNItemPermalinkParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNItemPermalinkParserTests.swift; sourceTree = "<group>"; };
+		D3E57EF5A17ED1E275D7C97B /* Conversation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conversation.swift; sourceTree = "<group>"; };
+		D49454EB8A2444F0ACF29552 /* MarkdownIngestor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownIngestor.swift; sourceTree = "<group>"; };
+		D4979839DD219D86DD186282 /* HNTag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNTag.swift; sourceTree = "<group>"; };
+		D5DE48F02749E1A125C15B3C /* HNAlgoliaError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNAlgoliaError.swift; sourceTree = "<group>"; };
+		D9E6E34F8C50DEE47B423014 /* ProblemStageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProblemStageViewModel.swift; sourceTree = "<group>"; };
+		DA1DB726EC1E1FF0A6DC7218 /* RedditAPIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedditAPIError.swift; sourceTree = "<group>"; };
+		DD99638669990654EFD3DC15 /* MyCommentsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCommentsSheet.swift; sourceTree = "<group>"; };
+		DDDB115DF747B98651F584AC /* ConversationServiceTopicsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationServiceTopicsTests.swift; sourceTree = "<group>"; };
+		E00648501B3E6D33ECB205CB /* TuistBundle+AudienceFinderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistBundle+AudienceFinderTests.swift"; sourceTree = "<group>"; };
+		E21102EAFEC41DB8700800F9 /* PrettyJSON.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrettyJSON.swift; sourceTree = "<group>"; };
+		E28F02B46515BC0A65BDC8D1 /* QuoteSelectionStrictness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteSelectionStrictness.swift; sourceTree = "<group>"; };
+		E3864ECFB0B2F029A24F1CF2 /* ClaudeLLMProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeLLMProviderTests.swift; sourceTree = "<group>"; };
+		E4A155BF016F832E64F18511 /* FavoritesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesSheet.swift; sourceTree = "<group>"; };
+		E56D78862ADA7E5EEE43B9C5 /* MaterialIngestService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialIngestService.swift; sourceTree = "<group>"; };
+		E7DF39CD70CA650C1FDA803E /* LocalRepositoryStrictnessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalRepositoryStrictnessTests.swift; sourceTree = "<group>"; };
+		EB8F84BEC3D5A8E93A5149A1 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		EC68818DEEE837BA1AFEC66E /* SearchResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchResult.swift; sourceTree = "<group>"; };
+		ECC33FBC84B752231C66203A /* ProjectPhrase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectPhrase.swift; sourceTree = "<group>"; };
+		EF79EFC800B8698A91C7D828 /* SolutionStageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolutionStageViewModel.swift; sourceTree = "<group>"; };
+		EF7A9802FF2751837E226D6D /* WireRecorderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WireRecorderTests.swift; sourceTree = "<group>"; };
+		F11485F3147FC9B09D95C71A /* SearchTopic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchTopic.swift; sourceTree = "<group>"; };
+		F11DD97BCE83C5FA66DD6493 /* MaterialIngestServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialIngestServiceTests.swift; sourceTree = "<group>"; };
+		F58F507A5CBB720F56ADBB6C /* SearchRun.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchRun.swift; sourceTree = "<group>"; };
+		F9ED8149A74C8A69038F24F6 /* SelectedQuoteEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectedQuoteEntity.swift; sourceTree = "<group>"; };
+		FA248158B33E0AD2AF970D63 /* ProblemDefinition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProblemDefinition.swift; sourceTree = "<group>"; };
+		FAFA1815C8060CF5E1012F5F /* DiscoverySummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverySummary.swift; sourceTree = "<group>"; };
+		FBFAEAFE8017CAFA38E08DBF /* SearchStageDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchStageDependencies.swift; sourceTree = "<group>"; };
+		FC708FFE6A234AE4BC285E57 /* HNAlgoliaClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HNAlgoliaClientTests.swift; sourceTree = "<group>"; };
+		FF192C7FC1CECEBF982EAE18 /* ChatBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatBubble.swift; sourceTree = "<group>"; };
+		FF7E9564493B11198FA795F6 /* SearchDetailsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchDetailsSheet.swift; sourceTree = "<group>"; };
+		FF83F6FF8B755F2197D16B6B /* PersistenceContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceContainer.swift; sourceTree = "<group>"; };
+		FFB109467427949B9F1AECE6 /* answer-generation.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "answer-generation.md"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		55E59E024596F060E869FD8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5770E439A2676067AC59B55D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		10A26C51DC2BB25F29F3D447 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6C47E2799B068062AAE621C0 /* Prompts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		10D30390D3D0FC4B432BCB72 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				BEC2B0E3DAD586513BB1AE45 /* Components */,
+				CEFAA3316BC87AD568F38584 /* Theme.swift */,
+				26C186091B788EBCA08FB807 /* UUID+Stable.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		16AAB0E59361FBCD3CB615BB /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				2DC3F43610A1B0DCF6A9D3E6 /* HackerNewsSettingsPane.swift */,
+				338B0F62D564D5B2D98B89E5 /* RedditSignInSheet.swift */,
+				A03332CA06A3E69CAD4D85B0 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		1B7246654F655EB6972AF1DF /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				7DE854B3880AE39C9662C3DC /* NewProjectSheet.swift */,
+			);
+			path = Project;
+			sourceTree = "<group>";
+		};
+		23D1B62499F0650F5FB7564B /* SearchStage */ = {
+			isa = PBXGroup;
+			children = (
+				FAFA1815C8060CF5E1012F5F /* DiscoverySummary.swift */,
+				E4A155BF016F832E64F18511 /* FavoritesSheet.swift */,
+				DD99638669990654EFD3DC15 /* MyCommentsSheet.swift */,
+				5EAC64D640E2FB45452BF33B /* PendingRedditFetch.swift */,
+				E21102EAFEC41DB8700800F9 /* PrettyJSON.swift */,
+				FF7E9564493B11198FA795F6 /* SearchDetailsSheet.swift */,
+				B39C889E758F3AD75A808406 /* SearchDetailsTree.swift */,
+				FBFAEAFE8017CAFA38E08DBF /* SearchStageDependencies.swift */,
+				4D37A7A043C775249EC0262A /* SearchStageViewModel.swift */,
+				0514853E5E28B3EC1E1F5994 /* WireRecorder.swift */,
+			);
+			path = SearchStage;
+			sourceTree = "<group>";
+		};
+		27C5DE0457ACAB60FB961C6D /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				FF192C7FC1CECEBF982EAE18 /* ChatBubble.swift */,
+				8DEEA2034E44584A61F5D2CE /* ChatView.swift */,
+				5F5E34917CFE11EDEB428DA9 /* PendingBorderOverlay.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		3882A9A5540A2725D2E0C9B6 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				5F8D8423D3714227631AD6B0 /* Models */,
+				321EF53B62D4777338EF4BD6 /* LLMProvider.swift */,
+				4363BE80D6411CB10A006899 /* ProjectFingerprint.swift */,
+				8DFEEC7F5A69423329B307BB /* ProviderErrors.swift */,
+				E28F02B46515BC0A65BDC8D1 /* QuoteSelectionStrictness.swift */,
+				5E437E99748B52A8AD44A71A /* Repository.swift */,
+				4BC60D54FE19B80B912BFA07 /* SearchEngine.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		38A2DAD40F66A546AD08CA5C /* AudienceFinder */ = {
+			isa = PBXGroup;
+			children = (
+				C98D02760CDECF210A0B5449 /* App */,
+				3882A9A5540A2725D2E0C9B6 /* Domain */,
+				3C91037217F24AE9AE4FE578 /* Features */,
+				8C196CFBD4E7FB3231281875 /* Persistence */,
+				3DB39ECEDBB5C0FC11FB4C4D /* Providers */,
+				10A26C51DC2BB25F29F3D447 /* Resources */,
+				AC44B2EAD7096EDC30E10AA8 /* Services */,
+				10D30390D3D0FC4B432BCB72 /* UI */,
+				7602FC2199E44B4718DF2C90 /* Utilities */,
+				18C3BC3A0013F913A6414D0D /* AudienceFinder.entitlements */,
+				58AEFFE194049B0446ECA331 /* Info.plist */,
+			);
+			path = AudienceFinder;
+			sourceTree = "<group>";
+		};
+		38E863276BB273B64177527A /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				533D04C5FD375215EC3B8ED1 /* ChatMessage.swift */,
+				D3E57EF5A17ED1E275D7C97B /* Conversation.swift */,
+				B49E865413A1BAD42A732C84 /* Material.swift */,
+				FA248158B33E0AD2AF970D63 /* ProblemDefinition.swift */,
+				2BE9AE31FCDD7E781A6C879E /* Project.swift */,
+				ADD0423941264EB1924F4832 /* ProviderConfig.swift */,
+				EC68818DEEE837BA1AFEC66E /* SearchResult.swift */,
+				F58F507A5CBB720F56ADBB6C /* SearchRun.swift */,
+				F11485F3147FC9B09D95C71A /* SearchTopic.swift */,
+				F9ED8149A74C8A69038F24F6 /* SelectedQuoteEntity.swift */,
+				7E0452651948901709F720DA /* SolutionDefinition.swift */,
+				43DB041B8030E0A9D628DFBF /* TopicList.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		3C91037217F24AE9AE4FE578 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				27C5DE0457ACAB60FB961C6D /* Chat */,
+				F0F5B34ECFB9703BEF840D99 /* Content */,
+				41662C8D6AF1C5E08957FC79 /* Materials */,
+				524A74023B5C98C7C2E994E9 /* ProblemStage */,
+				1B7246654F655EB6972AF1DF /* Project */,
+				B37B66CCFB5D88C377CCA017 /* ProjectSettings */,
+				23D1B62499F0650F5FB7564B /* SearchStage */,
+				16AAB0E59361FBCD3CB615BB /* Settings */,
+				90A5E7B2682E8AEAF11DC3F1 /* Shell */,
+				F5BBC3007BE6D849618009CF /* SolutionStage */,
+				9FFFCE81FECF24E847124A1B /* TopicsStage */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		3D7F5D1F4D9AD32997A4D8FE /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				1D9C157F8A3C94A8860A8B20 /* PrettyJSONTests.swift */,
+				CEAA08B47D655C9B495485BD /* SearchStageViewModelHNReplyTests.swift */,
+				23ECCA3E6F41DFF52E79B9B6 /* SearchStageViewModelTests.swift */,
+				A554533C4C079DCFC3433643 /* UserCommentsCacheMigrationTests.swift */,
+				EF7A9802FF2751837E226D6D /* WireRecorderTests.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		3DB39ECEDBB5C0FC11FB4C4D /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				B00E5241D650D4472AAC74B5 /* LLM */,
+				FB6DFD781EFBFC55C3C07AE5 /* Search */,
+			);
+			path = Providers;
+			sourceTree = "<group>";
+		};
+		41662C8D6AF1C5E08957FC79 /* Materials */ = {
+			isa = PBXGroup;
+			children = (
+				455C696EFD1756D70686E7D9 /* AddMaterialButton.swift */,
+				0976919BEB581D920C07B112 /* MaterialsPanel.swift */,
+			);
+			path = Materials;
+			sourceTree = "<group>";
+		};
+		41E0F403809420660E190A10 /* Derived */ = {
+			isa = PBXGroup;
+			children = (
+				CA6A5B11C82FEE510326DF2C /* InfoPlists */,
+				D824CB3184B28B120F083069 /* Sources */,
+			);
+			path = Derived;
+			sourceTree = "<group>";
+		};
+		524A74023B5C98C7C2E994E9 /* ProblemStage */ = {
+			isa = PBXGroup;
+			children = (
+				1AA9FE206CE3466589CBF628 /* ProblemDraftView.swift */,
+				D9E6E34F8C50DEE47B423014 /* ProblemStageViewModel.swift */,
+			);
+			path = ProblemStage;
+			sourceTree = "<group>";
+		};
+		52A8BE0D8B9E8B78742206D0 /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				38A2DAD40F66A546AD08CA5C /* AudienceFinder */,
+				B648C5B885A259D2A59482BF /* AudienceFinderTests */,
+				41E0F403809420660E190A10 /* Derived */,
+			);
+			name = Project;
+			sourceTree = "<group>";
+		};
+		5F8D8423D3714227631AD6B0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CF715CB1BBE35DCA409E540D /* AnswerStyle.swift */,
+				611955C4FB552400383C5716 /* ChatRole.swift */,
+				2E6F22072E17AFEA5DB093C1 /* Comment.swift */,
+				26DC895FB0E51DBBF16DA21E /* ContentType.swift */,
+				AB546F0A42503C37440EAAAB /* ConversationTurn.swift */,
+				17448461A1439128157D6C6A /* LLMMessage.swift */,
+				6FBCF8CCEC8D1403614BF8D2 /* PermalinkURL.swift */,
+				984CF5EA742269B220B10FC1 /* Post.swift */,
+				CFDAEB7517A7FABAAD185A41 /* ProblemDraft.swift */,
+				ECC33FBC84B752231C66203A /* ProjectPhrase.swift */,
+				17C88101B467D060C3D901DC /* RedditAuthCredentials.swift */,
+				40859A062B0ED3A68A0F0706 /* RedditUserActivity.swift */,
+				43369F50E5CF57F4791171B4 /* SearchPlatform.swift */,
+				491679686F262B03E5CDD3A7 /* SelectedQuote.swift */,
+				5454EC23B639A03EBA4FDF94 /* SolutionDraft.swift */,
+				543263144A75629590E476A7 /* Stage.swift */,
+				7D0C4AB4A7063B9C2592A311 /* TopicPhrase.swift */,
+				4CB6997310C3642406826F82 /* TopicsDraft.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5FEC1C5CA59AC6A3441FD137 /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				3F1A712C6436A0A391CDF024 /* ClaudeLLMProviderCaptureTests.swift */,
+				E3864ECFB0B2F029A24F1CF2 /* ClaudeLLMProviderTests.swift */,
+				C21AFC762AE318C321FE7F6E /* HackerNewsSearchEngineTests.swift */,
+				FC708FFE6A234AE4BC285E57 /* HNAlgoliaClientTests.swift */,
+				C95C24D5D5A968DE1E2FA3A9 /* HNAlgoliaHitTests.swift */,
+				D39B8523731EBDFE059618CF /* HNItemPermalinkParserTests.swift */,
+				770BE5B845C75829B28C29B2 /* HNTestURLProtocol.swift */,
+				3905AB76B29A5CE8DB53F943 /* RedditAPIClientCaptureTests.swift */,
+				C49E0BC346055733EE0AE8AE /* RedditAPIClientTests.swift */,
+				2BA37785784368BC13A9EBDE /* RedditPermalinkParserTests.swift */,
+				CF508A3F4E0E54DD022599C3 /* RedditQuerySanitizerTests.swift */,
+			);
+			path = Providers;
+			sourceTree = "<group>";
+		};
+		640A82D499AA113DB1699939 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				93B1A2F7CE4E1DDD5DB87ECA /* EngineFactoryTests.swift */,
+				37379C67830E9AA20F7D042E /* ProjectFingerprintTests.swift */,
+				21918C29FA6BE8FBD3F245D0 /* QuoteSelectionStrictnessTests.swift */,
+				6498069A18559ED0E09C0DFE /* SmokeTest.swift */,
+				C9623A60D31EFDCB7EBA7D21 /* StageTests.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		6C47E2799B068062AAE621C0 /* Prompts */ = {
+			isa = PBXGroup;
+			children = (
+				FFB109467427949B9F1AECE6 /* answer-generation.md */,
+				892FEB6CD7F993EBD4625A65 /* problem.md */,
+				2C53507B5D8D7412B8D7CFE3 /* quote-selection-balanced.md */,
+				25CAC63F43A98F6CBC6DDAE2 /* quote-selection-loose.md */,
+				B3588FA386AFD37F589A452F /* quote-selection-strict.md */,
+				BB6515F14A27364877D524EB /* solution.md */,
+				489C3C74159692A7695D2C40 /* topics.md */,
+			);
+			path = Prompts;
+			sourceTree = "<group>";
+		};
+		7602FC2199E44B4718DF2C90 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				619F77BB285BA433AEF408C4 /* Logger.swift */,
+				D49454EB8A2444F0ACF29552 /* MarkdownIngestor.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		775A40F17021761C2E70EC59 /* Reddit */ = {
+			isa = PBXGroup;
+			children = (
+				8E207D7B497ED86CE35DFE24 /* RedditPermalinkParser.swift */,
+				3873D27464581BBEF7F26B45 /* RedditSearchEngine.swift */,
+			);
+			path = Reddit;
+			sourceTree = "<group>";
+		};
+		8C196CFBD4E7FB3231281875 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				38E863276BB273B64177527A /* Entities */,
+				BFEEA02A55FA9ED4F92A17B7 /* KeychainStore.swift */,
+				3F3EFE158F1A1EC146756AAD /* LocalRepository.swift */,
+				31DD21F659ECAD1EE1CDD736 /* ModelSchemaV1.swift */,
+				A7549715CB694917F3726E8E /* ModelSchemaV2.swift */,
+				FF83F6FF8B755F2197D16B6B /* PersistenceContainer.swift */,
+				0C701101F92CFF0A0FE565A6 /* SecretsStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		90A5E7B2682E8AEAF11DC3F1 /* Shell */ = {
+			isa = PBXGroup;
+			children = (
+				831410901FE172B2B87F4A51 /* MainWindowView.swift */,
+				A2FDDF17D2F3F9ADDAD4755B /* SidebarView.swift */,
+			);
+			path = Shell;
+			sourceTree = "<group>";
+		};
+		9CD29C593BAD5B3AB823CE0F /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				032A8F28544CB226C84E78A9 /* KeychainStoreTests.swift */,
+				A0CD60FC3585C3EE8EF390DE /* LocalRepositorySearchTests.swift */,
+				8D74CFB7CE774B8D52A13FC6 /* LocalRepositorySolutionTests.swift */,
+				E7DF39CD70CA650C1FDA803E /* LocalRepositoryStrictnessTests.swift */,
+				47D70DE529F6DC24BB331703 /* LocalRepositoryTests.swift */,
+				5E68F6BE8A7C0119579CBCDC /* LocalRepositoryTopicsTests.swift */,
+				878A5A0693CDA1ED1AED4634 /* SecretsStoreTests.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		9FFFCE81FECF24E847124A1B /* TopicsStage */ = {
+			isa = PBXGroup;
+			children = (
+				7989563EFA5D44D1C4C634E6 /* TopicsStageViewModel.swift */,
+			);
+			path = TopicsStage;
+			sourceTree = "<group>";
+		};
+		A27580F84FBEB3C7E1E7DCCD /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2E15A7C4B8CEC6584179A30B /* ConversationServiceSolutionTests.swift */,
+				11C3D2332FDA6AC1352F9595 /* ConversationServiceTests.swift */,
+				DDDB115DF747B98651F584AC /* ConversationServiceTopicsTests.swift */,
+				7ED0D301DC232B9C9DD371B8 /* HNAccountStoreTests.swift */,
+				C4FD94366FF5ED1864CA4C8A /* HNActivityServiceTests.swift */,
+				F11DD97BCE83C5FA66DD6493 /* MaterialIngestServiceTests.swift */,
+				CFC4A2C031F6460936392335 /* QuoteSelectionServiceTests.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A3FC1B4F85309A74DC1BAAA6 /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				8D03C97E3768007197D0A2D4 /* claude_refinement_response.json */,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+		AC44B2EAD7096EDC30E10AA8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				70DCBE75D7BC96BE7CCE2946 /* AnswerGenerationService.swift */,
+				6594B55E2645E08134A919E8 /* ConversationService.swift */,
+				4C648ACB60FE4D305758FB13 /* DiscoveryService.swift */,
+				2E89E9F9FB39E196BF8DB32D /* ExtractionService.swift */,
+				60BE5F8027EB0FFD2DD1DA18 /* HNAccountStore.swift */,
+				17A60D1C72E6EBD08B61568F /* HNActivityService.swift */,
+				8A321D9F207EBF7F69F56FB3 /* JSONExtractor.swift */,
+				E56D78862ADA7E5EEE43B9C5 /* MaterialIngestService.swift */,
+				3DEE7D979164B56CFB3A6A5B /* ProjectService.swift */,
+				A2C6A337F4A9D85619CDE81D /* PromptLibrary.swift */,
+				CE7C9D107480EDABA038DE07 /* QuoteSelectionService.swift */,
+				7B8745F754C10ED5B70EA98B /* RedditAuthService.swift */,
+				6F18A058DAF4BB1E3A71589C /* RedditCookieJar.swift */,
+				2AF9EC68B7AA784F27831CFD /* RedditOAuthError.swift */,
+				B0A4085933D69143A4EB7208 /* WebAuthPresenter.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B00E5241D650D4472AAC74B5 /* LLM */ = {
+			isa = PBXGroup;
+			children = (
+				1D821F09EBBDB99E792300F5 /* ClaudeLLMProvider.swift */,
+				38C5F77575870D9E733B6B22 /* LLMProviderRegistry.swift */,
+			);
+			path = LLM;
+			sourceTree = "<group>";
+		};
+		B37B66CCFB5D88C377CCA017 /* ProjectSettings */ = {
+			isa = PBXGroup;
+			children = (
+				96B631E7589883F1BD89A4AA /* ProjectLLMSettingsStore.swift */,
+				0718C94595C8C15852F5BB5B /* ProjectLLMSettingsView.swift */,
+				38C591864B62967A07B95939 /* ProjectPhrasesStore.swift */,
+				9287FEA4B9225252E9079428 /* ProjectSettingsSheet.swift */,
+			);
+			path = ProjectSettings;
+			sourceTree = "<group>";
+		};
+		B648C5B885A259D2A59482BF /* AudienceFinderTests */ = {
+			isa = PBXGroup;
+			children = (
+				640A82D499AA113DB1699939 /* Domain */,
+				3D7F5D1F4D9AD32997A4D8FE /* Features */,
+				A3FC1B4F85309A74DC1BAAA6 /* Fixtures */,
+				9CD29C593BAD5B3AB823CE0F /* Persistence */,
+				5FEC1C5CA59AC6A3441FD137 /* Providers */,
+				A27580F84FBEB3C7E1E7DCCD /* Services */,
+				B7A6E3642EDE4FC4870A933C /* AudienceFinderTests.entitlements */,
+			);
+			path = AudienceFinderTests;
+			sourceTree = "<group>";
+		};
+		BEC2B0E3DAD586513BB1AE45 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				4CAE4CC28560241DF890EC94 /* ApprovalBanner.swift */,
+				574D43E0817903A159D5707A /* PlatformPicker.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		BEE159E51A7431B688527696 = {
+			isa = PBXGroup;
+			children = (
+				DA1FA12D5CCD4DE4D0FC420A /* Products */,
+				52A8BE0D8B9E8B78742206D0 /* Project */,
+			);
+			sourceTree = "<group>";
+		};
+		C98D02760CDECF210A0B5449 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				27A9382D6DCC3519AB6CD486 /* AppContainer.swift */,
+				EB8F84BEC3D5A8E93A5149A1 /* AppEnvironment.swift */,
+				6489C32866435D136954BCC2 /* AudienceFinderApp.swift */,
+				201A172F82E85A89F72910F0 /* ProxyConfig.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CA6A5B11C82FEE510326DF2C /* InfoPlists */ = {
+			isa = PBXGroup;
+			children = (
+				8934499D8229DC2651A5070B /* AudienceFinderTests-Info.plist */,
+			);
+			path = InfoPlists;
+			sourceTree = "<group>";
+		};
+		D824CB3184B28B120F083069 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				3B8DA3A5A0EFB0C741CD6068 /* TuistBundle+AudienceFinder.swift */,
+				E00648501B3E6D33ECB205CB /* TuistBundle+AudienceFinderTests.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		DA1FA12D5CCD4DE4D0FC420A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				637351BC591125691DBDCF3F /* AudienceFinder.app */,
+				80077E5B68AE8968E6529A89 /* AudienceFinderTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F0F5B34ECFB9703BEF840D99 /* Content */ = {
+			isa = PBXGroup;
+			children = (
+				974707CA79442DE47B8D5B4B /* ProblemTabView.swift */,
+				6A2EE4AF135498D317BE4FA9 /* ProjectContentView.swift */,
+				5B45A18B0BD5FD0BC2C4797C /* ProjectInfoHeader.swift */,
+				C901A038C7A17056BDB3D549 /* SearchTabView.swift */,
+				5877D040B113BE621FF40901 /* SolutionTabView.swift */,
+				CB400E06B3BD8460EA670915 /* TopicsTabView.swift */,
+			);
+			path = Content;
+			sourceTree = "<group>";
+		};
+		F20D46195FF40B244EE9332D /* HackerNews */ = {
+			isa = PBXGroup;
+			children = (
+				5A773BB17E8075D0AB1551D4 /* HackerNewsSearchEngine.swift */,
+				0EB75E272CD22E97107F5CBA /* HNAlgoliaClient.swift */,
+				D5DE48F02749E1A125C15B3C /* HNAlgoliaError.swift */,
+				38F8F710521AE532AC5CEB05 /* HNAlgoliaHit.swift */,
+				B0450E7CA8F30CAA3343CB50 /* HNItemPermalinkParser.swift */,
+				D4979839DD219D86DD186282 /* HNTag.swift */,
+			);
+			path = HackerNews;
+			sourceTree = "<group>";
+		};
+		F5BBC3007BE6D849618009CF /* SolutionStage */ = {
+			isa = PBXGroup;
+			children = (
+				10665963B59396F148F36DB5 /* SolutionDraftView.swift */,
+				EF79EFC800B8698A91C7D828 /* SolutionStageViewModel.swift */,
+			);
+			path = SolutionStage;
+			sourceTree = "<group>";
+		};
+		FB6DFD781EFBFC55C3C07AE5 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				F20D46195FF40B244EE9332D /* HackerNews */,
+				775A40F17021761C2E70EC59 /* Reddit */,
+				609A92C727DC4D88FD4368D5 /* RedditAPIClient.swift */,
+				DA1DB726EC1E1FF0A6DC7218 /* RedditAPIError.swift */,
+				9EEED2AB9DAE73FA3C483443 /* RedditQuerySanitizer.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		180C02E226F530B323E64F9C /* AudienceFinderTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 555108C6290CF9255DB1DCE1 /* Build configuration list for PBXNativeTarget "AudienceFinderTests" */;
+			buildPhases = (
+				B4120EC8628CDD19AEFD6069 /* Sources */,
+				BAACA78D5C389BB92D5C3370 /* Resources */,
+				5770E439A2676067AC59B55D /* Frameworks */,
+				562972FDE26143E8C6435B37 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC6F18B7ED26A407892DC2D4 /* PBXTargetDependency */,
+			);
+			name = AudienceFinderTests;
+			packageProductDependencies = (
+			);
+			productName = AudienceFinderTests;
+			productReference = 80077E5B68AE8968E6529A89 /* AudienceFinderTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6FEF3DB3F83B2B4621BE2994 /* AudienceFinder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B05E0313F2DE55F7E565935B /* Build configuration list for PBXNativeTarget "AudienceFinder" */;
+			buildPhases = (
+				11AC282C34033E08F126AAFB /* Sources */,
+				5A4814B18F9E0308AAB6E304 /* Resources */,
+				55E59E024596F060E869FD8E /* Frameworks */,
+				64AAF7C4639805699FAAE6D9 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AudienceFinder;
+			packageProductDependencies = (
+			);
+			productName = AudienceFinder;
+			productReference = 637351BC591125691DBDCF3F /* AudienceFinder.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		372A4745D2C531641918207A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				ORGANIZATIONNAME = "Boguslaw Parol";
+				TargetAttributes = {
+					180C02E226F530B323E64F9C = {
+						TestTargetID = 6FEF3DB3F83B2B4621BE2994;
+					};
+				};
+			};
+			buildConfigurationList = DED8AD58CE2EEE9E4FC02B04 /* Build configuration list for PBXProject "AudienceFinder" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = BEE159E51A7431B688527696;
+			productRefGroup = DA1FA12D5CCD4DE4D0FC420A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6FEF3DB3F83B2B4621BE2994 /* AudienceFinder */,
+				180C02E226F530B323E64F9C /* AudienceFinderTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5A4814B18F9E0308AAB6E304 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8745ACCBA59EE16972CE07CF /* answer-generation.md in Resources */,
+				36609EECF98749C26BABB797 /* problem.md in Resources */,
+				96920362821B377FE975CC78 /* quote-selection-balanced.md in Resources */,
+				0EC6955CBA5D05FAEF21E0E6 /* quote-selection-loose.md in Resources */,
+				AAF900622D24F33D0A9F9AAD /* quote-selection-strict.md in Resources */,
+				5B683597E82E13D88C8DC57A /* solution.md in Resources */,
+				E1FD76F8F2F59F855FE1F66A /* topics.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BAACA78D5C389BB92D5C3370 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FDBC575EAEA6302F9DFE6648 /* claude_refinement_response.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		11AC282C34033E08F126AAFB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A38FA7DA9E851C9A2A9DF05E /* AppContainer.swift in Sources */,
+				B6D9BBC6197FE1347204A602 /* AppEnvironment.swift in Sources */,
+				4E0EB4BDBEB1189612E7968D /* AudienceFinderApp.swift in Sources */,
+				2E411AFD1B25D0744512F14D /* ProxyConfig.swift in Sources */,
+				E381BD05481633B7146C857A /* LLMProvider.swift in Sources */,
+				9C968E879A0BAA2FDF730E48 /* AnswerStyle.swift in Sources */,
+				3E8007FC38E4FE77036C94EF /* ChatRole.swift in Sources */,
+				1181A9254562F8E654708719 /* Comment.swift in Sources */,
+				E848B886AEC108D3E69E4FE4 /* ContentType.swift in Sources */,
+				C552EC97AB7693836AC63B57 /* ConversationTurn.swift in Sources */,
+				2228FC1A2AC4AAC2A3C7706A /* LLMMessage.swift in Sources */,
+				86C20D606F9CF59A2E65124B /* PermalinkURL.swift in Sources */,
+				B0B8F777B83BD2DC287AA205 /* Post.swift in Sources */,
+				6F7BE27CFE6574232580A6FC /* ProblemDraft.swift in Sources */,
+				59D38369D2BBEDCCD514117A /* ProjectPhrase.swift in Sources */,
+				6349F23AF7609AC738B8F770 /* RedditAuthCredentials.swift in Sources */,
+				8DE69A0BD57E682247AB91B9 /* RedditUserActivity.swift in Sources */,
+				CC6179565F96D594D84459C8 /* SearchPlatform.swift in Sources */,
+				29D5A2739D0884B8302B3FD0 /* SelectedQuote.swift in Sources */,
+				207C9864DD5DDEA36AE9D618 /* SolutionDraft.swift in Sources */,
+				1913DD1932D57784D8849E01 /* Stage.swift in Sources */,
+				791D48BDB07E42C0113B7882 /* TopicPhrase.swift in Sources */,
+				6945653997A5B1596485F435 /* TopicsDraft.swift in Sources */,
+				7C9D3C07CA1B1B84CA69A0E2 /* ProjectFingerprint.swift in Sources */,
+				95F5435E51762F7C3F81E7A9 /* ProviderErrors.swift in Sources */,
+				230415FF2F9407B7CD465464 /* QuoteSelectionStrictness.swift in Sources */,
+				95DE1FCE8518C18D8F786C36 /* Repository.swift in Sources */,
+				1342DADFE2A05378F1CF489A /* SearchEngine.swift in Sources */,
+				D274B6FE528C15828EAC1662 /* ChatBubble.swift in Sources */,
+				ADA519D9BFB0FA229BAA5014 /* ChatView.swift in Sources */,
+				AD7C373BE0E5F593C1227497 /* PendingBorderOverlay.swift in Sources */,
+				9E555E20F8DFA2DB0DAE88C9 /* ProblemTabView.swift in Sources */,
+				25F06E68F2DE2F920EA738AB /* ProjectContentView.swift in Sources */,
+				0DF410753064FCAB18B8F924 /* ProjectInfoHeader.swift in Sources */,
+				1C939145629C0CA2966E614C /* SearchTabView.swift in Sources */,
+				2FE3CB42021E8FB7BAB0195C /* SolutionTabView.swift in Sources */,
+				B7F366A3E47EC0DB347D1CAA /* TopicsTabView.swift in Sources */,
+				738354754A24A2170BBDCD3A /* AddMaterialButton.swift in Sources */,
+				0ACCDFAD62FE140ABAB349EE /* MaterialsPanel.swift in Sources */,
+				91E1C65864EF9F05B0A82E64 /* ProblemDraftView.swift in Sources */,
+				156A3E79C37D785D85373C01 /* ProblemStageViewModel.swift in Sources */,
+				886DD7EEFFBB8CDDCA0EE257 /* NewProjectSheet.swift in Sources */,
+				81552E0CE4DB4AF85F2B96D4 /* ProjectLLMSettingsStore.swift in Sources */,
+				3F9B254F9ECE86F9ADA81ED4 /* ProjectLLMSettingsView.swift in Sources */,
+				74438D99CA7FF7397A5B2902 /* ProjectPhrasesStore.swift in Sources */,
+				FB6976398A887E8DDF74F07F /* ProjectSettingsSheet.swift in Sources */,
+				C9BDE217FCF5B1266EC53EE1 /* DiscoverySummary.swift in Sources */,
+				E4E85D0E14C12771352DD7E0 /* FavoritesSheet.swift in Sources */,
+				CCE678368008F04BBECE2390 /* MyCommentsSheet.swift in Sources */,
+				C78A472AD34F418796B85562 /* PendingRedditFetch.swift in Sources */,
+				2EF5B4EED5E217F57170BFDF /* PrettyJSON.swift in Sources */,
+				72DAE324065541C81360A670 /* SearchDetailsSheet.swift in Sources */,
+				0C6B8CF6FE84D8DADDB249E9 /* SearchDetailsTree.swift in Sources */,
+				BD764492B1E34F04887D3162 /* SearchStageDependencies.swift in Sources */,
+				0AA81B57FECA41E9F475115B /* SearchStageViewModel.swift in Sources */,
+				FC8A7F8F709386650D96FBEE /* WireRecorder.swift in Sources */,
+				8AF2489B5B4E2411180792E7 /* HackerNewsSettingsPane.swift in Sources */,
+				CD6CC2BEF11D4FA11B719077 /* RedditSignInSheet.swift in Sources */,
+				B07088E161404AB034B250A9 /* SettingsView.swift in Sources */,
+				126DE39B2AED326B7EC4C569 /* MainWindowView.swift in Sources */,
+				EDED36E55A59B146D8E7D424 /* SidebarView.swift in Sources */,
+				778977722E2E471D70E28A01 /* SolutionDraftView.swift in Sources */,
+				C6E04614A5338B203075E277 /* SolutionStageViewModel.swift in Sources */,
+				F9E769F3F6095AF38251C86F /* TopicsStageViewModel.swift in Sources */,
+				E8789159289F8F67567B0DB0 /* ChatMessage.swift in Sources */,
+				D7954295B7F0535B705282FA /* Conversation.swift in Sources */,
+				89429935298F9E5893F1ABF2 /* Material.swift in Sources */,
+				AE88AC4F834EE22716EC4B77 /* ProblemDefinition.swift in Sources */,
+				048AA33CAEFD991267D0924D /* Project.swift in Sources */,
+				0F1D88C796470FCE7FE37683 /* ProviderConfig.swift in Sources */,
+				6DB3088F9C87A4A69198E029 /* SearchResult.swift in Sources */,
+				9585EDF387EADC94DD720E4B /* SearchRun.swift in Sources */,
+				B02FC8FF7C37A7928EBBCBFE /* SearchTopic.swift in Sources */,
+				47398431DA165751B2169DD0 /* SelectedQuoteEntity.swift in Sources */,
+				87A980BFBA4067D35437B524 /* SolutionDefinition.swift in Sources */,
+				26C1F587A9359D21305790FF /* TopicList.swift in Sources */,
+				311A9325B842097A0C7A8F10 /* KeychainStore.swift in Sources */,
+				3A9BD82C31E055EC5C2DAEAF /* LocalRepository.swift in Sources */,
+				B2A3B95478D566908CE46501 /* ModelSchemaV1.swift in Sources */,
+				66F046BAC14E3240C515590A /* ModelSchemaV2.swift in Sources */,
+				FBA52B629B3D9D5ACAD74B6D /* PersistenceContainer.swift in Sources */,
+				51154C9CB460D5F63D2359EC /* SecretsStore.swift in Sources */,
+				38BB8751FE1961F100B08115 /* ClaudeLLMProvider.swift in Sources */,
+				D4DDB2AAE0E305F90D41F880 /* LLMProviderRegistry.swift in Sources */,
+				0763C9C9B9F9D0DE54CB8671 /* HNAlgoliaClient.swift in Sources */,
+				8F2137A9C2422698E2F699CD /* HNAlgoliaError.swift in Sources */,
+				CE2DBFC29B208E3C3B26874A /* HNAlgoliaHit.swift in Sources */,
+				3B12AD51400672AB10975C70 /* HNItemPermalinkParser.swift in Sources */,
+				83B54D1FD3EDD1402F6F525C /* HNTag.swift in Sources */,
+				7995F4C27CC2E35D836FB59B /* HackerNewsSearchEngine.swift in Sources */,
+				D7C8FFD186670D27B19E2FC1 /* RedditPermalinkParser.swift in Sources */,
+				E802A990F01F35193F4E867C /* RedditSearchEngine.swift in Sources */,
+				8CBF03588344B283C253B5AD /* RedditAPIClient.swift in Sources */,
+				FA31FD0302C19270D672E094 /* RedditAPIError.swift in Sources */,
+				2E210B8F8B55E5F24E2233B9 /* RedditQuerySanitizer.swift in Sources */,
+				7ED530D55830137118865462 /* AnswerGenerationService.swift in Sources */,
+				B96A541447CA38163F80800A /* ConversationService.swift in Sources */,
+				1F98EE9A24729925A292D5E1 /* DiscoveryService.swift in Sources */,
+				0C87841973CDE66300AE173C /* ExtractionService.swift in Sources */,
+				33990248745D9B0EC94C98E4 /* HNAccountStore.swift in Sources */,
+				183B242708B86F2BD985A58D /* HNActivityService.swift in Sources */,
+				6C1531A4B98D73B266E07708 /* JSONExtractor.swift in Sources */,
+				35CAD7081173E5AC4A24BA1B /* MaterialIngestService.swift in Sources */,
+				BFA38874C9ED385CD2BFBFA1 /* ProjectService.swift in Sources */,
+				588DEC9E48D54ACE903D9FE2 /* PromptLibrary.swift in Sources */,
+				BEF47E7B68DD69BBB5A07F62 /* QuoteSelectionService.swift in Sources */,
+				5E04ED96155A323604A5D2E2 /* RedditAuthService.swift in Sources */,
+				987B1BB4D02F404F36E80140 /* RedditCookieJar.swift in Sources */,
+				8CE435DD1A718BFF4436F57B /* RedditOAuthError.swift in Sources */,
+				8037CB0F6266F75DBCE8F45C /* WebAuthPresenter.swift in Sources */,
+				8681A954B32136D05EE8D1AE /* ApprovalBanner.swift in Sources */,
+				C891A783C629BA71B0C1F205 /* PlatformPicker.swift in Sources */,
+				ED1D463C76147E21C7A95829 /* Theme.swift in Sources */,
+				19B768304F58EBFFCCEA789C /* UUID+Stable.swift in Sources */,
+				2332C1448008741AB8A9C3F6 /* Logger.swift in Sources */,
+				08156C9E2DC3D3BDAAF30ACC /* MarkdownIngestor.swift in Sources */,
+				3BEE9260FC46C572D01C6DE2 /* TuistBundle+AudienceFinder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4120EC8628CDD19AEFD6069 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E234E72A9B23A9BC78161AC /* EngineFactoryTests.swift in Sources */,
+				97154C5F7B600D21EBD86335 /* ProjectFingerprintTests.swift in Sources */,
+				14DD24F6392077711CDF0807 /* QuoteSelectionStrictnessTests.swift in Sources */,
+				4A6CA51D5C05E0E06547DD95 /* SmokeTest.swift in Sources */,
+				4C0F0BF6144D70F6E54F6B0E /* StageTests.swift in Sources */,
+				A99B0F3B09B3FC2B537825B6 /* PrettyJSONTests.swift in Sources */,
+				0A42F75FC171D1F3B6567082 /* SearchStageViewModelHNReplyTests.swift in Sources */,
+				C9408044CC8481AC05638E31 /* SearchStageViewModelTests.swift in Sources */,
+				C39860DB7EA0268FA43B5B28 /* UserCommentsCacheMigrationTests.swift in Sources */,
+				0347CA143A0C4ECB5E014D69 /* WireRecorderTests.swift in Sources */,
+				6559FF88D7160C9F6486C321 /* KeychainStoreTests.swift in Sources */,
+				E9DD61A62527EE1C8F3274B3 /* LocalRepositorySearchTests.swift in Sources */,
+				5C3C290EF215096056B42817 /* LocalRepositorySolutionTests.swift in Sources */,
+				F77F056C4666FEFF1DA3257D /* LocalRepositoryStrictnessTests.swift in Sources */,
+				6D4AC770A4C4306A28194416 /* LocalRepositoryTests.swift in Sources */,
+				D7ECE3239A2D0B378B9FBE93 /* LocalRepositoryTopicsTests.swift in Sources */,
+				1A41A0AE780D133AF19C4EE9 /* SecretsStoreTests.swift in Sources */,
+				2711A7401820C8AD28A032DA /* ClaudeLLMProviderCaptureTests.swift in Sources */,
+				FC07705DDD87CAEF59AE24AD /* ClaudeLLMProviderTests.swift in Sources */,
+				A35CA37A7F5154DA4C199F37 /* HNAlgoliaClientTests.swift in Sources */,
+				D4F87360535CDD982DCC7043 /* HNAlgoliaHitTests.swift in Sources */,
+				AED868A5D4D5779A3FF15768 /* HNItemPermalinkParserTests.swift in Sources */,
+				1F8454BBA881A2D364A952E9 /* HNTestURLProtocol.swift in Sources */,
+				E9DD7F3C414B69518202CEC5 /* HackerNewsSearchEngineTests.swift in Sources */,
+				06E10C6B6551A2428837AFCA /* RedditAPIClientCaptureTests.swift in Sources */,
+				974A91EA41D8826C574B2437 /* RedditAPIClientTests.swift in Sources */,
+				248E4CF241A8DCDBEC9A7FEE /* RedditPermalinkParserTests.swift in Sources */,
+				4E08E7A2D6D77A8DFC195D3C /* RedditQuerySanitizerTests.swift in Sources */,
+				66F8C40254E43858984499FE /* ConversationServiceSolutionTests.swift in Sources */,
+				DC45A1542FE14D93FBCFAAEE /* ConversationServiceTests.swift in Sources */,
+				DA345079FA1EAAE63FA92FD8 /* ConversationServiceTopicsTests.swift in Sources */,
+				9498DF58808A29F338BCFED6 /* HNAccountStoreTests.swift in Sources */,
+				5BC230AECF62D2E3CA82EC7A /* HNActivityServiceTests.swift in Sources */,
+				49220B0B6A19B8CB0670D4F3 /* MaterialIngestServiceTests.swift in Sources */,
+				50C9DBC3C31941F623359395 /* QuoteSelectionServiceTests.swift in Sources */,
+				3081033485B3C550EED1F1D5 /* TuistBundle+AudienceFinderTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CC6F18B7ED26A407892DC2D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AudienceFinder;
+			target = 6FEF3DB3F83B2B4621BE2994 /* AudienceFinder */;
+			targetProxy = 8EDA82676133D74D10D7C340 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4C6E2729DEA2FCE9A56EA28B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		55D9E60291164B7CA72F2ABA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AudienceFinder/AudienceFinder.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = AudienceFinder/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.boguslawparol.audiencefinder;
+				PRODUCT_NAME = AudienceFinder;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		5E21A0A78A345A5A8BEAEED1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		BBD74974BD152ADB0CEF5988 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AudienceFinder/AudienceFinder.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = AudienceFinder/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.boguslawparol.audiencefinder;
+				PRODUCT_NAME = AudienceFinder;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C53272CB7484A9EEAD1C91FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_ENTITLEMENTS = AudienceFinderTests/AudienceFinderTests.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				INFOPLIST_FILE = "Derived/InfoPlists/AudienceFinderTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.boguslawparol.audiencefinder.tests;
+				PRODUCT_NAME = AudienceFinderTests;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AudienceFinder.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AudienceFinder";
+				TEST_TARGET_NAME = AudienceFinder;
+			};
+			name = Release;
+		};
+		D1C7487FA2E5DF39F080F5A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_ENTITLEMENTS = AudienceFinderTests/AudienceFinderTests.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				INFOPLIST_FILE = "Derived/InfoPlists/AudienceFinderTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.boguslawparol.audiencefinder.tests;
+				PRODUCT_NAME = AudienceFinderTests;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AudienceFinder.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AudienceFinder";
+				TEST_TARGET_NAME = AudienceFinder;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		555108C6290CF9255DB1DCE1 /* Build configuration list for PBXNativeTarget "AudienceFinderTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1C7487FA2E5DF39F080F5A4 /* Debug */,
+				C53272CB7484A9EEAD1C91FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B05E0313F2DE55F7E565935B /* Build configuration list for PBXNativeTarget "AudienceFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBD74974BD152ADB0CEF5988 /* Debug */,
+				55D9E60291164B7CA72F2ABA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DED8AD58CE2EEE9E4FC02B04 /* Build configuration list for PBXProject "AudienceFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E21A0A78A345A5A8BEAEED1 /* Debug */,
+				4C6E2729DEA2FCE9A56EA28B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 372A4745D2C531641918207A /* Project object */;
+}

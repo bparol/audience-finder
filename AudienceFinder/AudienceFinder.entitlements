@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- To use the Data Protection Keychain (kSecUseDataProtectionKeychain = true),
+         add keychain-access-groups here AND switch to a real development signing identity.
+         Without this entitlement, SecItem calls with kSecUseDataProtectionKeychain return
+         errSecMissingEntitlement (-34018). KeychainStore detects this at runtime and falls
+         back to the file-based Keychain transparently.
+
+         When enabling development signing (Signing & Capabilities > Automatically manage
+         signing, Team = <your team>), uncomment:
+
+    <key>keychain-access-groups</key>
+    <array>
+        <string>$(AppIdentifierPrefix)com.boguslawparol.audiencefinder</string>
+    </array>
+    -->
+</dict>
+</plist>
